@@ -1,7 +1,7 @@
 {
   "mai": {
-    "nap": "2026-12-20",
-    "slug": "szinte-otthonos"
+    "nap": "2026-12-21",
+    "slug": "konyelv"
   },
   "mutatott": [
     "gyertek-uljuk-korul-a-hamutartot",
@@ -55,6 +55,7 @@
     "mohas-pad",
     "itthoni-pad",
     "az-elet-ertelme",
-    "szinte-otthonos"
+    "szinte-otthonos",
+    "konyelv"
   ]
 }
