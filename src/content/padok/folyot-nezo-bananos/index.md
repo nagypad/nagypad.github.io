@@ -1,6 +1,6 @@
 ---
 title: Folyót néző banános
-date: "2026-12-26"
+date: "2026-12-24"
 coords:
   - 18.2474606
   - 121.0050656
