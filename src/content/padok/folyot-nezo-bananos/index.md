@@ -1,6 +1,9 @@
 ---
 title: Folyót néző banános
 date: "2026-12-26"
+coords:
+  - 18.2474606
+  - 121.0050656
 tags:
   - hegy
   - folyópart
