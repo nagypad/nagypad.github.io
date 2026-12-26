@@ -4,6 +4,7 @@ date: "2026-12-26"
 coords:
   - 18.2474606
   - 121.0050656
+place: Calanasan, Apayao, Fülöp-szigetek
 tags:
   - hegy
   - folyópart
