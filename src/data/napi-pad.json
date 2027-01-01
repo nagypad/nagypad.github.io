@@ -1,7 +1,7 @@
 {
   "mai": {
-    "nap": "2026-12-31",
-    "slug": "sorminta"
+    "nap": "2027-01-01",
+    "slug": "templomos"
   },
   "mutatott": [
     "gyertek-uljuk-korul-a-hamutartot",
@@ -66,6 +66,7 @@
     "sarga",
     "fuj",
     "villamos",
-    "sorminta"
+    "sorminta",
+    "templomos"
   ]
 }
